@@ -9,7 +9,7 @@ void Food::Draw(){
 
 Food::Food(std::deque<Vector2> snakeBody){
     // Load the food image from the assets folder and create a texture
-    image = LoadImage("/home/kingofnone/Documents/C++/Retro Snake 2/assets/Fruit Sprite/food_1/food/apple.png");
+    image = LoadImage("assets/Fruit Sprite/food_1/food/apple.png");
     texture = LoadTextureFromImage(image);
     // Place the food at a random grid cell that does not overlap the snake
     position = GenerateRandomFoodPos(snakeBody);
