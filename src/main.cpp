@@ -3,9 +3,9 @@
 #include "obj.h"
 
 // Globals
-const int cellSize = 30;           // Size of one grid cell in pixels
-const int cellCount = 23;          // Number of cells per row/column in the grid
-const int offset = 75; //Determine width of the border
+const int cellSize = 25;           // Size of one grid cell in pixels
+const int cellCount = 25;          // Number of cells per row/column in the grid
+const int offset = 50; //Determine width of the border
 
 int screenWidth = (cellSize * cellCount);  // Screen width in pixels (30 * 23 = 690)
 int screenHeight = (cellSize * cellCount); // Screen height in pixels (30 * 23 = 690)

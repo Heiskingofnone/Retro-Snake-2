@@ -9,8 +9,15 @@ void Food::Draw(){
 
 Food::Food(std::deque<Vector2> snakeBody){
     // Load the food image from the assets folder and create a texture
-    image = LoadImage("assets/Fruit Sprite/food_1/food/apple.png");
+    
+    try{image = LoadImage("assets/Fruit Sprite/food_1/food/apple.png");
+    
     texture = LoadTextureFromImage(image);
+    }
+    catch(const std::runtime_error& e){
+        TraceLog(LOG_WARNING, e.what());
+
+    }
     // Place the food at a random grid cell that does not overlap the snake
     position = GenerateRandomFoodPos(snakeBody);
 }
